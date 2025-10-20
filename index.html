@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minha Loja</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#fff; }
+    img { width:100%; display:block; }
+    .botoes {
+      position: fixed;
+      bottom: 15px;
+      right: 15px;
+      display: flex;
+      gap: 10px;
+      z-index: 999;
+    }
+    .btn {
+      background: #111;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn.whatsapp { background: #25D366; }
+  </style>
+</head>
+<body>
+
+  <!-- AS IMAGENS DO CANVA VÃO AQUI -->
+  <img src="home.png" alt="Página inicial" />
+  <img src="sobre.png" alt="Sobre a loja" />
+  <img src="contato.png" alt="Contato" />
+
+  <!-- BOTÕES FIXOS NO CANTO -->
+  <div class="botoes">
+    <a class="btn whatsapp" href="https://wa.me/55SEUNUMERO?text=Ol%C3%A1%20tenho%20interesse%20nos%20produtos" target="_blank">WhatsApp</a>
+    <a class="btn" href="https://sualoja.com" target="_blank">Ir pra loja</a>
+  </div>
+
+</body>
+</html>
